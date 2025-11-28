@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",function(){var e=document.querySelectorAll(".reveal");var t=new IntersectionObserver(function(n){n.forEach(function(n){if(n.isIntersecting){n.target.classList.add("reveal-visible");t.unobserve(n.target)}})},{threshold:0.15});e.forEach(function(n){t.observe(n)})});

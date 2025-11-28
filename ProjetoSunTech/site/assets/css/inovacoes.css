@@ -1,0 +1,92 @@
+/* ---------- CORES E BASE (PADRÃO SUNTECH) ---------- */
+:root{--suntech-dark-blue:#0f1c2d;--suntech-medium-blue:#1f77b4;--suntech-yellow:#fdd835;--suntech-white:#ffffff;--suntech-light-panel-bg:#1a2a3a}
+:root[data-theme="light"]{--suntech-dark-blue:#f5f7fa;--suntech-medium-blue:#22577a;--suntech-yellow:#fdd835;--suntech-white:#0f1c2d;--suntech-light-panel-bg:#ffffff}
+
+body{font-family:Arial,sans-serif;background-color:var(--suntech-dark-blue);margin:0;padding:0;color:var(--suntech-white)}
+
+/* ---------- HEADER E LOGO ---------- */
+.header-logo {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.site-logo {
+  max-width: 220px;
+  height: auto;
+}
+
+/* ---------- MENU / NAVBAR ---------- */
+.nav-main{background-color:var(--suntech-medium-blue);padding:15px 0;box-shadow:0 2px 8px rgba(0,0,0,.2);display:flex;justify-content:center}
+
+.nav-inner {
+  width: 1100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-main ul {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-main ul li a{text-decoration:none;color:var(--suntech-white);font-weight:bold}
+
+.theme-toggle{margin-left:12px;background:var(--suntech-yellow);color:var(--suntech-dark-blue);border:none;border-radius:20px;padding:6px 14px;font-weight:bold;cursor:pointer}
+
+/* ---------- TÍTULO ---------- */
+.titulo{text-align:center;font-size:24px;text-transform:uppercase;margin:20px auto;color:var(--suntech-white)}
+
+/* ---------- GRID PRINCIPAL ---------- */
+.container{display:grid;grid-template-columns:2fr 1.2fr;gap:20px;padding:0 20px 20px}
+
+/* ---------- BOXES ---------- */
+.box{background-color:var(--suntech-light-panel-bg);padding:15px;border-radius:10px;box-shadow:0 0 10px rgba(0,0,0,.2);text-align:center}
+
+.box h2{color:var(--suntech-white);font-size:18px;margin-top:0;border-bottom:1px solid rgba(255,255,255,.2);padding-bottom:5px}
+
+.box-content{font-size:14px;line-height:1.6;color:var(--suntech-white);text-align:left}
+
+.box-content ul {
+  padding-left: 20px;
+  margin: 10px 0;
+}
+
+.box img{width:100%;height:auto;border-radius:6px;border:1px solid #bbb;display:block;margin:0 auto}
+
+/* ---------- IMAGENS ESPECIAIS ---------- */
+.imagem-pequena{width: 1px;height: 1px;object-fit:cover;border-radius:8px;margin-left:auto;flex-shrink:0;max-width:100%;align-self:flex-start}
+
+#impacto-content {
+  display: flex;
+  gap: 0,2px;
+  align-items: flex-start;
+}
+
+#impacto-text {
+  flex: 1;
+}
+
+/* ---------- RESPONSIVO ---------- */
+@media (max-width: 900px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .box img {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  #impacto-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .imagem-pequena {
+    margin: 10px auto 0;
+  }
+}

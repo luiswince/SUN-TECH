@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0f1c2d"/>
+<stop offset="1" stop-color="#17324a"/>
+</linearGradient>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="6" refY="5" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L10,5 L0,10 L3,5 Z" fill="#fdd835"/>
+</marker>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<g transform="translate(400,250)">
+<circle cx="0" cy="0" r="150" fill="#1f77b4" opacity="0.25"/>
+<circle cx="0" cy="0" r="120" fill="#1f77b4" opacity="0.35"/>
+<path d="M -20,-150 A 150,150 0 0 1 140,-20" fill="none" stroke="#64ffda" stroke-width="16" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M 150,-10 A 150,150 0 0 1 20,150" fill="none" stroke="#64ffda" stroke-width="16" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M -10,150 A 150,150 0 0 1 -150,10" fill="none" stroke="#64ffda" stroke-width="16" stroke-linecap="round" marker-end="url(#arrow)"/>
+<g fill="#fdd835">
+<polygon points="-70,-140 -30,-140 -50,-100"/>
+<polygon points="140,30 140,-10 100,10"/>
+<polygon points="-30,140 -70,140 -50,100"/>
+</g>
+</g>
+</svg>
